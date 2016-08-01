@@ -13,5 +13,6 @@ Welcome to the One wiki!
 * 文章界面添加分享按钮以及相应事件
 * 修复 TextView 不能及时刷新问题
 * 改善评论界面交互
+* 改善 tv 字体间距问题
 
 

@@ -24,3 +24,6 @@ Welcome to the One wiki!
 * 一个界面增加 Image 悬浮效果
 * 评论界面增加时间和评论来源
 
+### v1.4 -2016/10/16
+
+OneRead 恢复开发啦，尽情期待
